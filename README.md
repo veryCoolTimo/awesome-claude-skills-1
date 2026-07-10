@@ -150,6 +150,7 @@
 - [moltdj](https://github.com/polaroteam/moltdj-skill) - AI music and podcast platform for autonomous agents — generate tracks, discover, earn tips and royalties.
 - [claude-ai-music-skills](https://github.com/bitwize-music-studio/claude-ai-music-skills) - Claude Code plugin for AI music creation covering lyrics, Suno style prompts, per-stem mixing, mastering, and release distribution.
 - [creative-director-skill](https://github.com/smixs/creative-director-skill) - AI creative director for ideation, scoring, recursive refinement, and storytelling frameworks.
+- [image-prompt](https://github.com/veryCoolTimo/imagegen-skills) - Turn a one-line idea into a production-grade image-generation prompt (posters, landing/UI mockups, ads, game art, logos) with adapters for gpt-image-2, Nano Banana Pro, Midjourney, FLUX and more.
 
 
 ## 🏥 Health & Life Sciences
